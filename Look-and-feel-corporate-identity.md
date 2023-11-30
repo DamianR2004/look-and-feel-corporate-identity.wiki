@@ -1,6 +1,24 @@
 
 # Analyseren
 
+## Terugblik
+Deze sprint heb ik vooral gewerkt aan het verbeteren van de favorieten-pagina. Deze userstory heb ik deze sprint afgemaakt. De vorige keer heb ik van Funda op 2 punten feedback gekregen. Dit waren : 
+
+* Let op de responsiveness in de header
+
+* Header nog onduidelijk
+
+Deze 2 dingen in de header waren nog een probleem die ik moest oplossen voor dat deze user-story definitief af is. In deze wiki laat ik zien dat ik het heb aangepast en op welke manier. 
+
+## Gebruik Github Projects
+
+In het assessment kreeg ik de tip Projects binnen Github te gebruiken in plaats van trello. Dit zorgt voor een betere samenwerking binnen GitHub. Zo hoef ik niet iedere keer te wisselen naar trello om mijn voortgang bij te houden. Een ander voordeel is dat ik meteen issues kan aanmaken in de projects en ze meteen kan oplossen. Hieronder heb ik een link en image van het bord ingevoegd:
+
+<img width="1512" alt="Scherm­afbeelding 2023-11-30 om 22 07 13" src="https://github.com/DamianR2004/look-and-feel-corporate-identity/assets/144007686/6f30a4eb-80f8-4dc8-a40c-f93d10a7664c">
+
+[GitHub Projects LDCI](https://github.com/users/DamianR2004/projects/1/views/1)
+
+
 
 
 # Ontwerpen
@@ -56,6 +74,55 @@ Nu heb ik in ieder geval al mijn errors opgelost en heb ik nog 1 warning open st
 
 <img width="1512" alt="Scherm­afbeelding 2023-11-30 om 20 43 57" src="https://github.com/DamianR2004/look-and-feel-corporate-identity/assets/144007686/28d71ef8-8677-4b78-b4ea-523f05d08fbe">
 
+## Issues
 
+Ook heb ik nog enkele issues gekregen van 2e jaars, docenten en een collega op werk. Deze issues hebben mij erg geholpen om problemen in te zien en ze ook op te lossen. Ik heb er in totaal 4 gekregen dat waren deze 4:
+
+* Vereenvoudig border-gebruik 
+
+Eerst had ik een probleem met mijn border. Ik had graag gewild dat ik 1 borderlijn kreeg aan de onderkant van mijn lijst en avatars. Ik gebruikte eerst border, border-left en border-right. Ik kon dit veel makkelijker op lossen door border-bottom te gebruiken. Dit heb ik geïmplementeerd en nu werkt het nog beter, en ook met minder code.
+
+* Geef semantische namen aan custom properties
+
+Nog een ander puntje was dat de namen voor mijn custom properties niet helemaal in orde waren. Zo gebruikte ik kleurnamen als properties en ook de headers. Dit heb ik opgelost door deze namen aan te passen zodat ze universeler zijn om te gebruiken. 
+
+* Schrijf je mediaquery's DRY
+
+Ook gebruikte ik eerst dubbele code door 3 verschillende classes in mijn mediaquery precies dezelfde elementen te geven. Dit heb ik nu verholpen door dit beter te structureren en heb ik veel regels aan code kunnen weghalen. 
+
+* Maak de header duidelijker 
+
+Deze issue heb ik van een collega op werk gekregen. toen ik hem mijn website liet zien vond hij (net als de mensen bij Funda) dat een deel van mijn header nog niet helemaal duidelijk. Ik heb dit nu opgelost door extra tekst in mijn header te zetten en een tooltip toe te voegen. Nu is het weer duidelijk en weten mensen wat ze kunnen doen.
+
+[Issues](https://github.com/DamianR2004/look-and-feel-corporate-identity/issues?q=is%3Aissue+is%3Aclosed)
+
+
+## Feedback Funda:
+
+Op woensdag 29 november 2023 hebben we weer een springreview/codereview van Funda gehad. Hier heb ik weer mijn website laten zien en heb ik ook weer feedback gekregen dat waren deze 4 dingen.
+
+Tips:
+
+* Zorg voor een switch dat je makkelijk van darkmode kan wisselen. 
+
+Momenteel werkt de darkmode of lightmode alleen op basis van de preferences in de OS. Maar dat is niet handig voor mensen die dit niet weten. Dus moet ik nog een switch erin zetten. 
+
+* Zorg dat je makkelijk terug kan naar de lijsten 
+
+Momenteel ben ik nog niet bezig geweest met de user-story over de lijsten (dit is wel mijn plan voor de volgende keer) maar een tip was wel om alvast te kijken hoe je terug naar het hoofdmenu gaat. Voor nu is dat nog niet relevant maar ik zou er wel op moeten letten. 
+
+
+Tops: 
+
+* De site ziet er smooth uit
+
+Lars was deze keer erg blij met het uiterlijk van de site. Ik had goed witruimte gelaten en alles zag er netjes uit, zowel op telefoon als laptop. Dus dat was erg fijn om te horen en ik weet dat ik de goede richting op ga. 
+
+* Top dat je de testen laat zien
+
+Ook was hij erg blij dat ik de 3 testen(lighthouse toegankelijkheid, lighthouse performance en W3C Validator) heb gedaan en aan hem iets zien. Hij gaf de tip om dit elke keer op te nemen in de wiki en te gaan vergelijken met de volgende sprint. Zo kan je zien dat je goed op weg bent. 
+
+
+Deze tips ga ik voor mijn volgende sprint toepassen en de tops blijf ik natuurlijk mee doorgaan. Zo kom ik uiteindelijk uit op een goed product.
 
 
