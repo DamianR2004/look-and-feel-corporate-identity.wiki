@@ -54,7 +54,8 @@ Ook heb ik nog een lighthouse performance test gedaan. Lars van Funda zei dat di
 Nu heb ik in ieder geval al mijn errors opgelost en heb ik nog 1 warning open staat. Hier kijk ik tijdens de volgende sprint naar of ik dit nog kan verbeteren. Hieronder heb ik nog een image ingevoegd:
 
 
-<img width="1512" alt="Scherm­afbeelding 2023-11-29 om 10 41 59" src="https://github.com/DamianR2004/look-and-feel-corporate-identity/assets/144007686/158d4360-60d9-40bd-985c-655e7a37ad9b">
+<img width="1512" alt="Scherm­afbeelding 2023-11-30 om 20 43 57" src="https://github.com/DamianR2004/look-and-feel-corporate-identity/assets/144007686/28d71ef8-8677-4b78-b4ea-523f05d08fbe">
+
 
 
 
