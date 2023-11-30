@@ -36,6 +36,18 @@ Voor deze keer heb ik niet heel erg veel moeten ontwerpen omdat alleen de header
 
 # Bouwen 
 
+Voor het bouwen heb ik deze keer gekozen om een darkmode theme aan de site toe te voegen. Tijdens de colleges hebben we geleerd hoe we een styleguide moeten maken voor de opdrachtgever. Sommige onderdelen die ik eerst niet gebruikte (basiskleuren) ben ik nu wel gaan gebruiken. 
+
+Tijdens een ander college hebben we geleerd custom properties te gaan gebruiken. Dit heeft heel erg geholpen voor de consistentie en minder regels code in mijn website. Nu heb ik mijn kleuren en font-sizes een property gegeven en kan ik ze makkelijk implementeren in mijn website. Hieronder heb ik nog een image en een code snippet ingevoegd: 
+
+<img width="298" alt="Scherm­afbeelding 2023-11-30 om 23 32 51" src="https://github.com/DamianR2004/look-and-feel-corporate-identity/assets/144007686/8edd1729-e1bc-4eab-b643-d7030d7dafcc">
+
+[Custom Properties ](https://github.com/DamianR2004/look-and-feel-corporate-identity/blob/dc24d7858129e39d281e8c907e14ff7e2f903dbc/styles/style.css#L21-L39)
+
+
+Ook hebben we geleerd hoe we onze CSS DRY kunnen schrijven. Dit betekend dat je zoveel mogelijk herhalingen binnen de code probeert weg te werken. Ik heb dit ook gedaan en heb ongeveer 20% van mijn CSS kunnen opschonen. Voor de volgende sprint ga ik nog eens kijken of ik het nog meer op kan schonen. In de 1.5.3 opdracht heb ik van mede-studenten gezien dat het mogelijk is.
+
+
 
 
 # Integreren 
