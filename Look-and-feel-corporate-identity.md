@@ -23,6 +23,15 @@ In het assessment kreeg ik de tip Projects binnen Github te gebruiken in plaats 
 
 # Ontwerpen
 
+Voor deze keer heb ik niet heel erg veel moeten ontwerpen omdat alleen de header aangepast moest worden. Hiervoor heb ik een kleine schets in Figma gemaakt. Dit idee heb ik uiteindelijk nog verbeterd en doorgevoerd in de website. En het idee was een goede oplossing voor iets waar ik eerder tegenaan liep. Hieronder heb ik een image van de schets ingevoegd en de bijbehorende link: 
+
+
+<img width="908" alt="Scherm­afbeelding 2023-11-30 om 22 24 33" src="https://github.com/DamianR2004/look-and-feel-corporate-identity/assets/144007686/63a2ecfa-7fac-4b6b-a8b3-e5808766cbfe">
+
+
+
+
+[Figma schets Heading](https://www.figma.com/file/SNaMQgIfuOi8DnGf8PRjaY/Untitled?type=design&node-id=0%3A1&mode=dev)
 
 
 # Bouwen 
